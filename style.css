@@ -296,22 +296,7 @@ figcaption {
     border: 1px solid #dce3e8;
 }
 
-/* Mobile-friendly layout */
-@media (max-width: 600px) {
-    .question {
-        padding: 15px;
-    }
 
-    #timer {
-        font-size: 18px;
-    }
-
-    #submitBtn,
-    #resetBtn {
-        width: 100%;
-        margin: 10px 0;
-    }
-}
 
 /* Correct question feedback */
 .answer-result.correct {
@@ -325,4 +310,40 @@ figcaption {
     background-color: #fde8e8;
     border-left: 5px solid #c82333;
     color: #721c24;
+}
+
+/* Milestone 3: fluid sizing and accessible navigation across all pages. */
+*, *::before, *::after { box-sizing: border-box; }
+main { width: 100%; }
+section, .card, .question { min-width: 0; overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
+nav a { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 12px; border-radius: 4px; }
+nav a[aria-current="page"] { background: #17324d; text-decoration: underline; }
+a:focus-visible, button:focus-visible, input:focus-visible, .table-scroll:focus-visible { outline: 3px solid #1680b8; outline-offset: 3px; }
+.table-scroll { max-width: 100%; overflow-x: auto; margin-top: 20px; }
+.table-scroll table { min-width: 460px; margin-top: 0; }
+.question label, #submitBtn, #resetBtn, .question input[type="text"] { min-height: 44px; }
+/* Tablet breakpoint: reduce spacing and allow navigation to wrap. */
+@media (max-width: 768px) {
+    header { padding: 25px 16px; }
+    header h1 { font-size: 1.8rem; }
+    nav { gap: 6px; padding: 10px; }
+    main { margin: 16px auto; padding: 16px; }
+    section, .question { padding: 18px; }
+    .card-container { gap: 14px; }
+    th, td { padding: 10px; }
+}
+/* Phone breakpoint: single-column cards, two-column menu, full-width quiz controls. */
+@media (max-width: 480px) {
+    header { padding: 20px 12px; }
+    header h1 { font-size: 1.5rem; }
+    nav { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    main { margin: 8px auto; padding: 10px; }
+    section, .question, .card { padding: 14px; }
+    .card-container { grid-template-columns: 1fr; }
+    h2 { font-size: 1.3rem; }
+    #timer { font-size: 18px; }
+    #submitBtn, #resetBtn { width: 100%; margin: 10px 0; }
+    .question input[type="text"] { max-width: none; }
+    #results { padding: 12px; }
 }

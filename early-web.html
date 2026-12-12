@@ -19,7 +19,7 @@
     <!-- Main navigation menu -->
     <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
-        <a href="early-web.html">Early Web</a>
+        <a href="early-web.html" aria-current="page">Early Web</a>
         <a href="modern-web.html">Modern Web</a>
         <a href="concepts.html">Key Concepts</a>
         <a href="references.html">References</a>
@@ -120,11 +120,14 @@
             </p>
         </section>
 
+        <!-- Research synthesis -->
+        <section><h2>Why the Early Web Mattered</h2><p>Open standards made it possible for different computers to exchange documents without requiring the same operating system. HTML described document structure, URLs identified resources, and HTTP defined how browsers requested them. Together these technologies separated publishing from the underlying network.</p><p>The early web was primarily read-oriented, but not exclusively static: forms and server-side programs also enabled interaction. Its limitations included slow connections, inconsistent browser support, and limited multimedia. These constraints encouraged later improvements in scripting and styling.</p><p>Further reading: <a href="https://www.w3.org/History.html">W3C web history</a>.</p></section>
         <!-- Historical timeline -->
         <section>
             <h2>Early Web Timeline</h2>
 
-            <table> border="1" cellpadding="10">
+            <!-- Scrollable table preserves column relationships on narrow screens. -->
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Research table, scroll horizontally if needed"><table>
                 <thead>
                     <tr>
                         <th>Year</th>
@@ -165,7 +168,7 @@
                         </td>
                     </tr>
                 </tbody>
-            </table>
+            </table></div>
         </section>
 
         <!-- Further reading -->

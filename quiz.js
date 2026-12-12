@@ -31,7 +31,8 @@ function startQuiz() {
     updateTimer();
 
     timerInterval = setInterval(function () {
-        timeLeft--;
+        // Derive remaining time from elapsed time to handle background tabs.
+        timeLeft = Math.max(0, timeLimit - Math.floor((Date.now() - startTime) / 1000));
         updateTimer();
 
         if (timeLeft <= 0) {

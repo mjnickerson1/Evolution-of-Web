@@ -21,7 +21,7 @@
     <nav aria-label="Main navigation">
         <a href="index.html">Home</a>
         <a href="early-web.html">Early Web</a>
-        <a href="modern-web.html">Modern Web</a>
+        <a href="modern-web.html" aria-current="page">Modern Web</a>
         <a href="concepts.html">Key Concepts</a>
         <a href="references.html">References</a>
         <a href="about.html">About</a>
@@ -142,7 +142,8 @@
                 these stages and concepts.
             </p>
 
-            <table>
+            <!-- Scrollable table preserves column relationships on narrow screens. -->
+            <div class="table-scroll" tabindex="0" role="region" aria-label="Research table, scroll horizontally if needed"><table>
                 <thead>
                     <tr>
                         <th>Feature</th>
@@ -181,13 +182,15 @@
                         <td>Decentralized services</td>
                     </tr>
                 </tbody>
-            </table>
+            </table></div>
 
             <p>
              
             </p>
         </section>
 
+        <!-- Research synthesis -->
+        <section><h2>Benefits and Trade-offs of the Modern Web</h2><p>Interactive applications can request data through APIs and update parts of a page without reloading it. This improves convenience but introduces complexity, including network failures, accessibility challenges and security risks. Responsive layouts help users access the same content on different devices rather than maintaining separate mobile websites.</p><p>Centralized Web 2.0 platforms simplify collaboration but can concentrate control over user data. Decentralized systems aim to distribute control, yet face challenges in usability, scalability and governance. These approaches coexist rather than replacing one another in a fixed sequence.</p><p>Further reading: <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">MDN JavaScript</a> and <a href="https://web.dev/">web.dev</a>.</p></section>
         <!-- Future of the web -->
         <section>
             <h2>The Future of Web Development</h2>
